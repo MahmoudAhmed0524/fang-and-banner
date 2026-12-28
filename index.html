@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fang and Banner</title>
+<meta name="claude:search" content="A pixel art arena fighting game. Create several heroes from eight fighters, or play the starter or a fully unlocked test hero, battle computer rivals, collect pets such as a green dragon and a hydra, buy and forge gear, and lead a clan in five-on-five clan wars over a map of lands. Friends can swap fighter codes to duel. Ten costume skins such as Dracula, Medusa and the Monkey King, spell effects such as fireballs and lightning, and a store in test mode. Sunset colosseum, retro 8-bit look. Also known as an avatar battler, auto battler or PvP-style RPG.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+20&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="load" role="status"><h1>Fang and Banner</h1><canvas role="img" aria-label="A toothpick flies at a tuna fish"></canvas><div><i></i></div><p>Loading</p><small>Tap to skip</small></div>
+<header id="top">
+  <h1>Fang and Banner</h1>
+  <div id="purse"></div>
+</header>
+<main id="app">
+  <section id="stagebox" aria-label="Stage">
+    <div class="frame"><canvas id="stage" role="img" aria-label="Your fighter and pets"></canvas><div id="hud" hidden></div><div id="plate"></div></div>
+    <div id="under"></div>
+  </section>
+  <div id="side">
+    <nav id="nav" aria-label="Game sections" hidden></nav>
+    <section id="panel" aria-live="off"><p>Opening the gates…</p></section>
+  </div>
+</main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="fighters.js"></script>
+<script src="engine.js"></script>
+<script src="fx.js"></script>
+<script src="stage.js"></script>
+<script src="loader.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
